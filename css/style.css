@@ -325,6 +325,7 @@ h1, h2, h3 {
 
 /* ---------- Testtérkép ---------- */
 .bodymap { position: relative; overflow: hidden; }
+.bodymap[hidden] { display: none; }
 .bodymap::before,
 .bodymap::after {
   content: "";

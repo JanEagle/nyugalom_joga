@@ -34,7 +34,7 @@
       <nav class="nav" id="nav" aria-label="Főmenü">
         <a href="#rolam">Rólam</a>
         <a href="#szolgaltatasok">Kezelések</a>
-        <a href="#testterkep">Hol fáj?</a>
+        <!-- Testtérkép egyelőre kikapcsolva: <a href="#testterkep">Hol fáj?</a> -->
         <a href="#arak">Árak</a>
         <a href="#gyik">Kérdések</a>
         <a href="#kapcsolat">Kapcsolat</a>
@@ -59,8 +59,9 @@
           <h1 id="hero-title">Kerülj újra <em>egyensúlyba</em>, kíméletesen</h1>
           <p class="hero-lead">Gyengéd, fájdalommentes kezelések és gerinctorna, hogy a tested lazuljon, az idegrendszered megnyugodjon, a mindennapjaid pedig könnyebbek legyenek.</p>
           <div class="hero-actions">
-            <a class="btn" href="#testterkep">Hol fáj? Testtérkép</a>
-            <a class="btn btn--ghost" href="#szolgaltatasok">Kezelések</a>
+            <a class="btn" href="#szolgaltatasok">Kezelések</a>
+            <a class="btn btn--ghost" href="#arak">Árak</a>
+            <!-- Testtérkép egyelőre kikapcsolva: <a class="btn" href="#testterkep">Hol fáj? Testtérkép</a> -->
           </div>
           <ul class="hero-facts">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fájdalommentes, gyengéd módszerek</li>
@@ -179,8 +180,11 @@
       </div>
     </section>
 
-    <!-- ===================== TESTTÉRKÉP ===================== -->
-    <section class="section bodymap" id="testterkep" aria-labelledby="map-title">
+    <!-- ===================== TESTTÉRKÉP =====================
+         EGYELŐRE KIKAPCSOLVA (a `hidden` attribútum miatt nem látszik, a tartalma megmaradt).
+         Visszakapcsolás: töröld a `hidden` attribútumot ezen a <section>-on, és vedd ki a
+         megjegyzésből a menü- és a lábléc-linket, valamint a hero gombját (keresd: "Testtérkép egyelőre kikapcsolva"). -->
+    <section class="section bodymap" id="testterkep" aria-labelledby="map-title" hidden>
       <div class="container">
         <header class="section-head section-head--center reveal">
           <span class="eyebrow">Interaktív testtérkép</span>
@@ -316,7 +320,7 @@
           </details>
           <details>
             <summary>Melyik kezelést válasszam?</summary>
-            <p>Ha nem vagy biztos benne, használd a „Hol fáj?” testtérképet, vagy írj nekem. Szívesen segítek választani.</p>
+            <p>Ha nem vagy biztos benne, írj vagy hívj nyugodtan. Szívesen segítek választani.</p>
           </details>
           <details>
             <summary>Mikor nem jöhetek kezelésre?</summary>
@@ -386,7 +390,7 @@
           <ul>
             <li><a href="#rolam">Rólam</a></li>
             <li><a href="#szolgaltatasok">Kezelések</a></li>
-            <li><a href="#testterkep">Hol fáj? – testtérkép</a></li>
+            <!-- Testtérkép egyelőre kikapcsolva: <li><a href="#testterkep">Hol fáj? – testtérkép</a></li> -->
             <li><a href="#arak">Árak</a></li>
             <li><a href="#gyik">Gyakori kérdések</a></li>
           </ul>

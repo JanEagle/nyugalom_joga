@@ -15,6 +15,13 @@ Statikus, magyar nyelvű weboldal jógaoktatónak (HTML + CSS + JS, nincs build 
 | `assets/img/` | Webre optimalizált képek (az eredeti PNG-k az `img/` mappában vannak) |
 | `vercel.json` | Vercel beállítások (tiszta URL-ek, biztonsági fejlécek, gyorsítótár) |
 
+## Interaktív testtérkép (jelenleg kikapcsolva)
+
+A testtérkép szakasz (`#testterkep`) egyelőre nem látszik, mert nem releváns a jelenlegi kezelésekhez, de a kód és a tartalom (`js/regions.js`) megmaradt. Visszakapcsolás az `index.html`-ben:
+
+1. a `<section ... id="testterkep" ... hidden>` elemről töröld a `hidden` attribútumot;
+2. a "Testtérkép egyelőre kikapcsolva" megjegyzésekbe tett három elemet (menü, hero gomb, lábléc link) vedd ki a megjegyzésből.
+
 ## Mit kell átírni élesítés előtt?
 
 A kitalált minta-adatokat érdemes lecserélni. Keresd a `TODO` megjegyzéseket, illetve ezeket:
