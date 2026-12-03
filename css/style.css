@@ -903,3 +903,14 @@ h1, h2, h3 {
   font-family: var(--serif); font-size: 1.25rem; letter-spacing: .22em; color: var(--forest);
 }
 .about-logo { display: block; width: 92px; height: auto; margin: 30px auto 0; }
+
+/* Kezelés-kártyák: az infósor kikerült, a "Részletek" gomb a kártya aljára igazodik */
+.cards--services .card-link { margin-top: auto; padding-top: 20px; }
+
+/* Felugró infóablakok: csak normál (400-as) betűvastagság, a gombok kivételével */
+.region-dialog h4,
+.region-dialog strong,
+.region-dialog .tags li,
+.region-dialog .rd-avoid-note,
+.region-dialog .rd-list strong,
+.region-dialog .rd-checks strong { font-weight: 400; }
