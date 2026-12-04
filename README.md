@@ -31,7 +31,7 @@ A kitalált minta-adatokat érdemes lecserélni. Keresd a `TODO` megjegyzéseket
 - e-mail: `info@example.com`
 - cím: `1111 Budapest, Minta utca 1.`
 - árak: az `index.html` Árlista szakaszában (a megadott árlista alapján)
-- a nyitókép (`assets/img/hero.jpg`) és a kapcsolat-szekció háttere (`banner.jpg`) még stock fotó, érdemes saját képre cserélni
+- a nyitókép (`assets/img/hero-v2.jpg` (mobilon `hero-mobile-v2.jpg`; a `/assets/` mappa egy évig gyorsítótárazott, ezért kép cseréjekor új fájlnevet adj)) és a kapcsolat-szekció háttere (`banner.jpg`) még stock fotó, érdemes saját képre cserélni
 - `adatvedelem.html`: a sárgával jelölt mezők
 
 ## Helyi előnézet
