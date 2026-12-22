@@ -14,7 +14,7 @@ window.SERVICES = [
     intro: [
       'A vagus masszázs gyengéd, idegrendszert nyugtató kezelés, amely segíthet csökkenteni a stresszt, támogatja az emésztést, és hozzájárul a szervezet természetes egyensúlyának visszaállításához.',
       'A vagus ideg – más néven bolygóideg – összeköti a központi idegrendszert a belső szervekkel és a kötőszöveti hálózatokkal (fascia). A kezelés során az idegrendszer átkapcsol a relaxált, paraszimpatikus működésre, és jelzi a testnek, hogy biztonságban van, pihenhet.',
-      'Ez a jelzés csökkentheti a stresszhormonok szintjét, lassíthatja a pulzust, és támogatja a szervezet öngyógyító folyamatait. Mozgásszervi panaszoknál is hasznos, mert a megnyugodott test könnyebben fogadja a további kezeléseket.'
+      'Ez a jelzés csökkentheti a stresszhormonok szintjét, lassíthatja a pulzust, és támogatja a szervezet öngyógyító folyamatait.'
     ],
     blocks: [
       {
