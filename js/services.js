@@ -56,11 +56,11 @@ window.SERVICES = [
         title: 'A viscerális masszázs hatásai',
         kind: 'check',
         items: [
-          ['Javítja az emésztőrendszer működését: ', 'segíthet puffadás, székrekedés, hasmenés, reflux és IBS-tünetek esetén.'],
-          ['Segíti a belső szervek mikrokeringését, ', 'ami támogatja a szervezet természetes kiürülési folyamatait.'],
-          ['Támogatja a kismedencei szervek egészségét: ', 'jótékony hatású lehet nőgyógyászati és urológiai panaszok esetén.'],
-          ['Hasi műtétek utáni rehabilitáció ', 'támogatása.'],
-          ['Csökkenti a stresszt: ', 'a hasi terület rengeteg idegvégződést tartalmaz, a finom technika nyugtatja a vegetatív idegrendszert.']
+          ['Javítja az emésztőrendszer működését: ', 'segíthet puffadás, székrekedés, hasmenés, reflux és IBS-tünetek esetén'],
+          ['Segíti a belső szervek mikrokeringését, ', 'ami támogatja a szervezet természetes kiürülési folyamatait'],
+          ['Támogatja a kismedencei szervek egészségét: ', 'jótékony hatású lehet nőgyógyászati és urológiai panaszok esetén'],
+          ['Hasi műtétek utáni rehabilitáció ', 'támogatása'],
+          ['Csökkenti a stresszt: ', 'a hasi terület rengeteg idegvégződést tartalmaz, a finom technika nyugtatja a vegetatív idegrendszert']
         ]
       }
     ],
@@ -99,10 +99,10 @@ window.SERVICES = [
         kind: 'check',
         items: [
           'Segít a krónikus hát-, nyak-, váll- és derékfájdalom enyhítésében',
-          ['Feloldja a fájdalmas izomcsomókat: ', 'kezeli a triggerpontokat és a szöveti letapadásokat.'],
-          ['Helyreállítja a mozgásszabadságot: ', 'nyújtja és rugalmassá teszi a kötőszövetet (fasciát).'],
-          ['Javítja a testtartást: ', 'felszabadítja a megrövidült izmokat.'],
-          ['Gyorsítja a sportolás utáni regenerációt: ', 'serkenti a vér- és nyirokkeringést a mélyebb szövetekben is.'],
+          ['Feloldja a fájdalmas izomcsomókat: ', 'kezeli a triggerpontokat és a szöveti letapadásokat'],
+          ['Helyreállítja a mozgásszabadságot: ', 'nyújtja és rugalmassá teszi a kötőszövetet (fasciát)'],
+          ['Javítja a testtartást: ', 'felszabadítja a megrövidült izmokat'],
+          ['Gyorsítja a sportolás utáni regenerációt: ', 'serkenti a vér- és nyirokkeringést a mélyebb szövetekben is'],
           'Csökkenti a stressz fizikai tüneteit'
         ]
       }
@@ -174,11 +174,11 @@ window.SERVICES = [
         items: [
           'Fokozza a vér- és nyirokkeringést',
           'Csökkenti a duzzanatokat, a szemkörnyéki duzzanatot is',
-          ['Feszesít és fiatalít: ', 'serkenti a kollagén és elasztin termelődését, simítja a ráncokat.'],
+          ['Feszesít és fiatalít: ', 'serkenti a kollagén és elasztin termelődését, simítja a ráncokat'],
           'Formásabb izomtónust, feszesebb, megemelt arckontúrt, határozottabb állvonalat eredményez',
           'Oldja az állkapocs területén felgyülemlett feszültséget',
           'Harmonizálja a vegetatív idegrendszert, erősíti a mélynyugalmi (paraszimpatikus) működést',
-          ['Fájdalomcsillapító hatású: ', 'a testünk egyetlen összefüggő fasciális (kötőszöveti) háló, ahol minden mindennel összefügg, ezért az arckezelés az egész testre kihat.']
+          ['Fájdalomcsillapító hatású: ', 'a testünk egyetlen összefüggő fasciális (kötőszöveti) háló, ahol minden mindennel összefügg, ezért az arckezelés az egész testre kihat']
         ]
       }
     ],
@@ -280,13 +280,13 @@ window.SERVICES = [
         title: 'Az előnyei',
         kind: 'check',
         items: [
-          ['Erősíti a gerincet stabilizáló izmokat, ', 'támogatja a megfelelő tartást.'],
-          ['Javítja a testtartást: ', 'segít az izomegyensúly helyreállításában.'],
-          ['Csökkenti a fájdalmat: ', 'enyhítheti a hát-, nyak- és deréktáji panaszokat.'],
-          ['Növeli a mozgástartományt, ', 'javítja a gerinc és az ízületek mobilitását.'],
-          ['Nyújtja a megrövidült izmokat, ', 'oldja a feszültséget és a merevséget.'],
+          ['Erősíti a gerincet stabilizáló izmokat, ', 'támogatja a megfelelő tartást'],
+          ['Javítja a testtartást: ', 'segít az izomegyensúly helyreállításában'],
+          ['Csökkenti a fájdalmat: ', 'enyhítheti a hát-, nyak- és deréktáji panaszokat'],
+          ['Növeli a mozgástartományt, ', 'javítja a gerinc és az ízületek mobilitását'],
+          ['Nyújtja a megrövidült izmokat, ', 'oldja a feszültséget és a merevséget'],
           'Javítja a koordinációt és az egyensúlyt',
-          ['Növeli a testtudatot: ', 'segít felismerni és korrigálni a helytelen mozgásmintákat.'],
+          ['Növeli a testtudatot: ', 'segít felismerni és korrigálni a helytelen mozgásmintákat'],
           'Segít megelőzni a mozgásszervi panaszok kialakulását, javítja az általános közérzetet'
         ]
       }
