@@ -52,4 +52,4 @@ Minden későbbi `git push` automatikusan frissíti az oldalt.
 
 ## Adatvédelem
 
-Az oldal nem használ sütiket, analitikát, külső betűtípusokat vagy beágyazott térképet, ezért sütibanner nem szükséges. Ha ezek közül bármelyiket később hozzáadod, frissítsd az `adatvedelem.html` oldalt is.
+Az oldal nem használ sütiket, analitikát vagy külső betűtípusokat. A Kapcsolat rész Google térképe csak a látogató kattintására töltődik be, ezért sütibanner nem szükséges (a térkép címe: `index.html` `#map-box` és a `js/main.js`). Ha ezek közül bármelyiket később hozzáadod, frissítsd az `adatvedelem.html` oldalt is.

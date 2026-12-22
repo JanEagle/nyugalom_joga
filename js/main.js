@@ -418,4 +418,19 @@
       btn.addEventListener('click', function () { openService(btn.getAttribute('data-service'), btn); });
     });
   }
+
+  /* Google térkép: csak a látogató kattintására töltődik be (GDPR: hozzájárulás) */
+  var mapBox = $('#map-box');
+  var mapBtn = $('#map-load');
+  if (mapBox && mapBtn) {
+    mapBtn.addEventListener('click', function () {
+      var frame = document.createElement('iframe');
+      frame.src = mapBox.getAttribute('data-src');
+      frame.title = 'Térkép: 1162 Budapest, Hársfa utca';
+      frame.referrerPolicy = 'no-referrer-when-downgrade';
+      frame.setAttribute('allowfullscreen', '');
+      mapBox.innerHTML = '';
+      mapBox.appendChild(frame);
+    });
+  }
 })();
