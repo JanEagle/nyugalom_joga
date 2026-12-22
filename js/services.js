@@ -79,21 +79,19 @@ window.SERVICES = [
   {
     id: 'melyszoveti',
     name: 'Mélyszöveti masszázs',
-    tagline: 'Nem a fájdalomról szól, hanem az ellazulásról',
     summary: 'Lassú, célzott technika a krónikus feszültségek és a mélyen rögzült izomblokkok oldására.',
     meta: 'Hát · Nyak · Váll · Derék',
     intro: [
       'A mélyszöveti masszázs a bőr alatti kötőszöveti rétegekbe, a fasciába és a mélyebb izomrétegekbe hatoló, lassú, manuális technika, amely a krónikus feszültségek és a mélyen rögzült mozgásszervi blokkok feloldására fókuszál.',
-      'Ha valaki eddig úgy gondolta, hogy a hatásos masszázs szükségszerűen fájdalmas, ez az élmény átírhatja ezt az elképzelést. A kezelés nem a fájdalom elviseléséről szól, hanem a test és az idegrendszer megnyugvásáról, az ellazulásról és a valódi feltöltődésről.',
-      'Egy egyszerű lazító masszázs enyhítheti a fájdalmat és egyéb tüneteket, a mélyszöveti masszázs viszont célzott technikákkal az okokkal is dolgozik.'
+      'Ha valaki eddig úgy gondolta, hogy a hatásos masszázs szükségszerűen fájdalmas, ez az élmény átírhatja ezt az elképzelést. A kezelés nem a fájdalom elviseléséről szól, hanem a test és az idegrendszer megnyugvásáról, az ellazulásról és a valódi feltöltődésről.'
     ],
     blocks: [
       {
         title: 'Két formában érhető el',
         kind: 'list',
         items: [
-          'Külön masszázsként, kötőszöveti mobilizációként.',
-          'Mozgásszervi panaszok esetén lokálisan, az adott terület mélyszöveti kezeléseként.'
+          'Teljes testes masszázsként, kötőszöveti mobilizációként',
+          'Mozgásszervi panaszok esetén lokálisan, az adott terület mélyszöveti kezeléseként'
         ]
       },
       {
@@ -125,12 +123,12 @@ window.SERVICES = [
   {
     id: 'nyirok',
     name: 'Nyirokmasszázs',
-    tagline: 'Lassú, ritmikus, kitisztító kezelés',
+    tagline: 'Lassú, ritmikus, tisztító kezelés',
     summary: 'Kíméletes mozdulatokkal támogatja a felgyülemlett folyadék és a salakanyagok elszállítását.',
     meta: 'Duzzanat · Nehéz láb · Fáradtság',
     intro: [
       'A nyirokmasszázs kíméletes, lassú, ritmikus mozdulatokkal támogatja a szervezetet a szövetek között pangó folyadék és a felhalmozódott anyagcseretermékek elszállításában.',
-      'Ezáltal a szervezet kitisztulhat, a gyulladásos folyamatok csillapodhatnak, vagy a már meglévők hamarabb lezajlanak.'
+      'Ezáltal a szervezet kitisztul, a gyulladásos folyamatok csillapodnak, vagy a már meglévők hamarabb lezajlanak.'
     ],
     note: 'A masszázs előtti napokban, de legalább a masszázs napján fogyassz a szokásosnál sokkal több vizet, hogy a szervezet könnyebben ki tudja választani a felhalmozódott anyagokat.',
     blocks: [
@@ -166,7 +164,7 @@ window.SERVICES = [
     summary: 'Az arc, az állkapocs, a nyak és a dekoltázs kötőszöveti kezelése: feszesít, frissít, oldja a feszültséget.',
     meta: '3–4 hetente ajánlott',
     intro: [
-      'A fasciális arckezelés különleges terápia, amely a mély kötőszövetekre hatva természetes módon feszesíti, liftingeli az arc, az állkapocs, a nyak és a dekoltázs bőrét, serkenti a kollagéntermelést, csökkenti a puffadást, és támogatja a szövetek kitisztulását.',
+      'A fasciális arckezelés különleges terápia, amely a mély kötőszövetekre hatva természetes módon feszesíti, liftingeli az arc, az állkapocs, a nyak és a dekoltázs bőrét, serkenti a kollagéntermelést, csökkenti a puffadást.',
       'A kezelés során az arc, az állkapocs, a nyak és a mellkas területén is dolgozunk. A tartós hatás érdekében három-négy hetente érdemes megismételni.'
     ],
     blocks: [
@@ -176,11 +174,11 @@ window.SERVICES = [
         items: [
           'Fokozza a vér- és nyirokkeringést',
           'Csökkenti a duzzanatokat, a szemkörnyéki duzzanatot is',
-          ['Feszesít és fiatalít: ', 'serkenti a kollagén- és elasztintermelődést, simítja a ráncokat.'],
+          ['Feszesít és fiatalít: ', 'serkenti a kollagén és elasztin termelődését, simítja a ráncokat.'],
           'Formásabb izomtónust, feszesebb, megemelt arckontúrt, határozottabb állvonalat eredményez',
           'Oldja az állkapocs területén felgyülemlett feszültséget',
           'Harmonizálja a vegetatív idegrendszert, erősíti a mélynyugalmi (paraszimpatikus) működést',
-          ['Fájdalomcsillapító hatású is lehet: ', 'a testünk egyetlen összefüggő fasciális (kötőszöveti) háló, ahol minden mindennel összefügg, ezért az arckezelés az egész testre kihat.']
+          ['Fájdalomcsillapító hatású: ', 'a testünk egyetlen összefüggő fasciális (kötőszöveti) háló, ahol minden mindennel összefügg, ezért az arckezelés az egész testre kihat.']
         ]
       }
     ],
